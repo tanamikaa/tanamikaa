@@ -1,121 +1,177 @@
-# Hi, I'm Anamika Kumari 👋
+<!-- ============ HERO ============ -->
+<div align="center">
 
-**Computer Science & Engineering Student | Full-Stack Developer | AI/ML Enthusiast**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6366f1&height=190&section=header&text=Anamika%20Kumari&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=I%20learn%20by%20building%20%C2%B7%20Full-Stack%20%C2%B7%20AI%2FML&descSize=17&descAlignY=58" width="100%" alt="Anamika Kumari" />
 
-I enjoy building practical software using web technologies, backend APIs, databases, and AI. I'm strengthening my software engineering fundamentals and looking for opportunities to learn, collaborate, and contribute to real-world projects.
+<a href="https://github.com/tanamikaa">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=CS+undergrad+at+Sitare+University+%C2%B7+Lucknow;Full-stack+apps+with+Next.js%2C+FastAPI+%26+Supabase;Multilingual+RAG+%C2%B7+Resume+AI+%C2%B7+IR+%26+recommenders;Looking+for+SWE+%2F+Full-Stack+%2F+AI-ML+internships" alt="Typing intro" />
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-tanamikaa-181717?style=flat&logo=github)](https://github.com/tanamikaa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/anamika-kumari-9b8154326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tanamika1207@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/anamika-kumari-9b8154326"><img src="https://img.shields.io/badge/LinkedIn-Anamika%20Kumari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tanamika1207@gmail.com"><img src="https://img.shields.io/badge/Email-tanamika1207-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Internships-22C55E?style=for-the-badge" alt="Open to internships" />
+</p>
+
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Third-year B.Tech student in Computer Science & Engineering at Sitare University / SRMU, Lucknow.
-- 💻 Interested in full-stack development, backend engineering, AI-powered applications, and data-driven products.
-- 🌱 Practising Data Structures & Algorithms, object-oriented programming, databases, and collaborative Git workflows.
-- 🤝 Enjoy working with teammates, reviewing code, and learning by building.
-- 🚀 Exploring a parking-management SaaS idea through **PlanMyParking**.
-- 🎯 Interested in software development, full-stack, and AI/ML internship opportunities.
+I'm a **third-year B.Tech Computer Science & Engineering student at Sitare University (SRMU), Lucknow**, and a **Dakshana Scholar** (JNV alumna).
+I started programming in Class 12 and have learned mostly by shipping things: role-based web platforms, AI-backed tools, and retrieval systems that are measured against benchmarks.
 
-## 🧰 Technical Skills
+- 🏗️ **Building:** full-stack products with real roles, permissions and data rules (Next.js · TypeScript · Supabase/PostgreSQL)
+- 🤖 **Exploring:** applied AI: LLM APIs, multilingual retrieval, RAG evaluation, information retrieval
+- 🧠 **Practising:** DSA on LeetCode, plus software engineering habits (branches, PRs, reviews, testing)
+- 🚀 **Startup track:** building *PlanMyParking* in the **Sitare Startup Program**
 
-- **Languages:** Java, Python, JavaScript, SQL
-- **Frontend:** HTML, CSS, React, Next.js, Vite, Tailwind CSS
-- **Backend:** FastAPI, Flask, REST APIs
-- **Databases:** MySQL, PostgreSQL, Supabase, Row-Level Security (RLS)
-- **AI & Data:** Gemini API, Pandas, NumPy, TF-IDF, cosine similarity, machine-learning fundamentals
-- **Tools:** Git, GitHub, Axios, PyMuPDF
-- **Core CS:** Data Structures & Algorithms, OOP, DBMS, searching and sorting, graphs, two pointers, sliding window
+<!-- ============ NOW ============ -->
+## 🔭 Currently Working On
 
----
+| | |
+|---|---|
+| 🅿️ **PlanMyParking** | Parking-management product: role-based console, dashboards, parking operations workflows (Next.js · TypeScript · Supabase) |
+| 📚 **Local Agentic RAG** | Improving cross-lingual (Hindi ↔ English) retrieval and answer checking |
+| 🧮 **DSA** | Graphs, dynamic programming and advanced data structures |
+| 🌐 **Open source** | Learning to read unfamiliar codebases and contribute through professional Git workflows |
 
+<!-- ============ SKILLS ============ -->
+## 🧰 Tech Stack
+
+<div align="center">
+
+**Built projects with**
+
+<img src="https://skillicons.dev/icons?i=java,py,js,ts,html,css,react,nextjs,vite,tailwind&perline=10" alt="Languages and frontend" />
+<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,supabase,sklearn,git,github,vscode&perline=10" alt="Backend, data and tools" />
+
+</div>
+
+| Area | Used in my projects | Currently learning |
+|---|---|---|
+| **Languages** | Java, Python, JavaScript, TypeScript, SQL | Writing cleaner, idiomatic Java |
+| **Frontend** | React, Next.js (App Router), Vite, Tailwind CSS, Axios | |
+| **Backend** | FastAPI, Flask, REST APIs, Uvicorn | Node.js |
+| **Data** | PostgreSQL, Supabase (Auth, RLS, Storage), MySQL, Pandas, NumPy | Schema design & migrations at scale |
+| **AI / IR** | Gemini API, TF-IDF + cosine similarity (scikit-learn), sentence-transformers, PyMuPDF, Tesseract OCR, Streamlit | Deep learning, NLP, computer vision, vector search (FAISS) |
+
+<!-- ============ PROJECTS ============ -->
 ## 🚀 Featured Projects
 
-### 1. AI Interviewer
-A resume-based mock interview application that generates questions and provides feedback on interview answers.
+### 🏗️ BuildTrack: Construction Site Management
+<a href="https://buildtrack-indol.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel" alt="Live demo" /></a>
+<a href="https://github.com/tanamikaa/buildtrack"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" alt="Code" /></a>
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-- Extracts resume text using PyMuPDF.
-- Uses FastAPI and the Gemini API for question generation and answer evaluation.
-- Provides feedback such as strengths, weaknesses, scores, and recommendations.
-- Frontend built with React, Vite, and Axios; includes a fallback flow for AI service failures.
+Construction sites still track attendance, expenses, advances and wages on paper. BuildTrack moves that into one dashboard for **Admins, Managers and Workers**.
+- **Two layers of access control:** server-side route guards in Next.js *plus* PostgreSQL **Row-Level Security**, so a worker can query only their own assignments, attendance, advances and salary.
+- **Permission-aware, project-scoped policies** driven by a `role_permissions` table. Managers get only the modules they've been explicitly granted.
+- Modules for projects, workers, attendance, expenses, advances, salaries, reports and users, with receipts kept in private Supabase Storage.
+- Versioned SQL migrations for upgrading an existing database without rebuilding it.
 
-**Tech stack:** Python, FastAPI, React, Vite, Axios, PyMuPDF, Gemini API  
-**Repository:** [Add your AI Interviewer repository link](YOUR_AI_INTERVIEWER_REPO_URL)
+### 🤖 AI Interviewer: Resume-Aware Mock Interviews
+<a href="https://github.com/tanamikaa/AI-Interviewer-Platform"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" alt="Code" /></a>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-### 2. BuildTrack
-A construction-management platform designed around role-specific workflows for administrators, managers, and workers.
+Upload a resume and get interview questions about *your own* experience, then a scored evaluation of your answers.
+```
+Resume PDF ─► PyMuPDF text extraction ─► FastAPI ─► Gemini ─► tailored questions
+Answers    ─► FastAPI /submit-interview ─► Gemini ─► technical & communication scores + feedback
+```
+- React + Vite frontend with a step-by-step flow (upload → interview → evaluation) talking to the API via Axios.
+- Error handling around the AI calls, so the app degrades gracefully when the model service is unavailable.
 
-- Supports attendance, work logs, and role-specific dashboards.
-- Uses role-based access control.
-- Uses Supabase and PostgreSQL Row-Level Security to help protect data.
+### 📚 Local Agentic RAG: Multilingual Document Q&A *(collaborative)*
+<a href="https://github.com/Arpita-Tripathi/local_agentic_rag_system"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" alt="Code" /></a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Local LLM](https://img.shields.io/badge/Local-LLM-6366F1?style=flat-square)
 
-**Tech stack:** Next.js, TypeScript, React, Tailwind CSS, Supabase, PostgreSQL  
-**Repository:** [Add your BuildTrack repository link](YOUR_BUILDTRACK_REPO_URL)
+Ask questions in Hindi, English or Hinglish about Hindi/English PDFs and get answers with citations, from a **local** language model.
+- **My work (12 of 13 commits):** the RAG pipeline, PDF extraction with OCR/layout fallbacks, the Streamlit UI, cross-lingual answering, evidence-backed translation, answer checks, page-quality detection, and fixes for legacy-font Hindi text.
+- Switching to a **multilingual embedding model** raised same-language **Recall@1 from 80.5% → 95.1%**, and with the tuned threshold the system **abstained on 100% of off-topic questions** instead of making up answers.
+- End-to-end with a local Gemma model: **97.6% citation accuracy (40 of 41)** and **15 of 15 unanswerable questions correctly refused**.<br/><sub>Figures from the project's own benchmark on a small sample set, not general guarantees.</sub>
+- Hardened against untrusted document text; tests run offline using a fake embedder.
 
-### 3. Job Junction
-A CV-to-job matching prototype that ranks job descriptions by text similarity.
+### 🔎 Job Junction: Resume-to-Job Matching
+<a href="https://github.com/tanamikaa/job_project"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github" alt="Code" /></a>
+![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
 
-- Uses TF-IDF to represent CV and job-description text.
-- Uses cosine similarity to rank potentially relevant jobs.
-- Built with Flask and Python.
+An information-retrieval take on job search: parse a CV (PDF/DOCX), represent it and every listing with **TF-IDF**, and rank jobs by **cosine similarity**.
+- Also includes market views: skills in demand, a skill co-occurrence network, jobs by city, company trends and salary vs. experience.
 
-**Tech stack:** Python, Flask, TF-IDF, cosine similarity  
-**Repository:** [Add your Job Junction repository link](YOUR_JOB_JUNCTION_REPO_URL)
+<details>
+<summary><b>➕ More things I've built</b></summary>
+<br/>
 
-### 4. PlanMyParking
-A parking-management SaaS concept for malls, hotels, multi-level parking areas, and large residential communities.
+| Project | What it is | Stack |
+|---|---|---|
+| 🅿️ **PlanMyParking** | Parking-management product built in the Sitare Startup Program: role-based console, dashboards, parking workflows *(in development)* | Next.js, TypeScript, Supabase |
+| [🧬 Myers Diff](https://github.com/tanamikaa/myers-diff-algorithm) | Myers' O(ND) diff algorithm from scratch, with a compact trace to keep memory low | Python |
+| [🎙️ VoiceGuard API](https://github.com/tanamikaa/voiceguard-api) | API that classifies MP3 audio as AI-generated or human, for 5 Indian languages | Python, FastAPI |
+| [📝 QuizHub](https://github.com/tanamikaa/OnlineQuizApp) | Create/join quizzes with codes, AI-assisted quiz creation, hashed-password auth | Flask |
+| [🕸️ SEIR Projects](https://github.com/tanamikaa/SEIR_Projects) | Search-engine & information-retrieval coursework: web scraping and indexing | Python |
+| 🎓 **JEE Advisor** | College and admission guidance tool for JEE aspirants, built as a competition entry | Python, FastAPI |
+| 🌌 **UniVerse** | Student/university-focused application | — |
 
-- Product direction includes parking-space visibility and customer/vehicle tracking.
-- Explores FASTag transaction support and optional valet workflows.
-- Developed as a startup concept through the Sitare Startup Program.
+</details>
 
-**Focus:** SaaS product development, parking operations, workflow automation  
-**Repository or demo:** [Add link if available](YOUR_PLANMYPARKING_URL)
+<!-- ============ DSA ============ -->
+## 🧮 Problem Solving
 
-### 5. JEE Advisor
-A student-focused project exploring JEE-related college and admission guidance, with backend development using FastAPI.
+<p>
+  <a href="https://leetcode.com/u/tanamika/"><img src="https://img.shields.io/badge/LeetCode-tanamika-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+</p>
 
-**Tech stack:** Python, FastAPI  
-**Repository:** [Add your JEE Advisor repository link](YOUR_JEE_ADVISOR_REPO_URL)
+**Topics:** arrays & strings · two pointers · sliding window · binary search · sorting · recursion · BSTs · graphs · dynamic programming
 
-### Other Projects
+<!-- ============ STATS ============ -->
+## 📈 GitHub Activity
 
-- **QuizHub** — quiz-based application.
-- **UniVerse** — student/university-focused application.
-- **CPS Hiring Platform** — collaborative multi-company hiring workflow with a Core API, scheduling service, notification service, and shared PostgreSQL database. Describe your own contribution specifically.
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=tanamikaa&theme=tokyonight&hide_border=true&background=0D1117" height="165" alt="Contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanamikaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6" height="165" alt="Top languages" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tanamikaa&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" width="100%" alt="Contribution graph" />
+</div>
 
----
+<!-- ============ EDU / EXPERIENCE ============ -->
+## 🎓 Education & Experience
 
-## 🏆 Achievements & Collaboration
+- **B.Tech, Computer Science & Engineering**, Sitare University (SRMU), Lucknow · *3rd year*<br/>
+  <sub>Coursework: DSA · DBMS · AI · Machine Learning · Deep Learning · Information Retrieval · Software Engineering</sub>
+- **Sitare Startup Program**: building PlanMyParking from MVP planning to modular features, with role-based permissions, schema migrations, and testing through branches and PRs.
+- **Collaborative Software Engineering**: a multi-service hiring application (Next.js, TypeScript, PostgreSQL) with backend services, database backup/restore, CI/CD and PR-based code review.
+- **Dakshana Scholar** · Jawahar Navodaya Vidyalaya alumna
 
-- 🧠 Worked on a team project for the Smart India Hackathon. Add the verified year, problem statement, result, and your contribution.
-- 👥 Team lead for a semester-long software project, practising branches, pull requests, and code reviews.
-- 🏐 National-level volleyball participation; also served as a team captain.
-- 💡 Developing a startup concept through the Sitare Startup Program.
+## 🏆 Achievements & Leadership
 
-## 📚 Currently Learning
+- 👥 **Team Lead** for a semester-long software project: planned the work and ran it through branches, pull requests and code reviews
+- 🧠 **Smart India Hackathon** team participant
+- 💡 Building a startup product (**PlanMyParking**) in the **Sitare Startup Program**
+- 🏐 **National-level volleyball** player and **team captain**
 
-- Writing clean, maintainable Java and improving DSA problem-solving.
-- Building REST APIs and working with relational databases.
-- Using Git and GitHub effectively for team collaboration.
-- Improving reliability and documentation for AI-enabled applications.
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=tanamikaa&show_icons=true&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanamikaa&layout=compact&hide_border=true)
-
----
-
+<!-- ============ CONNECT ============ -->
 ## 🤝 Let's Connect
 
-- **GitHub:** [github.com/tanamikaa](https://github.com/tanamikaa)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/anamika-kumari-9b8154326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-- **Email:** [tanamika1207@gmail.com](mailto:tanamika1207@gmail.com)
+I'm looking for **Software Engineering, Full-Stack and AI/ML internships**, and I'm happy to collaborate on open-source and real-world projects.
 
----
+<p>
+  <a href="https://www.linkedin.com/in/anamika-kumari-9b8154326"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tanamika1207@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/tanamikaa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/tanamika/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+</p>
 
-*Learning consistently, building thoughtfully, and improving one project at a time.*
-
-<!-- Before publishing: replace YOUR_* placeholders, verify project links and descriptions, remove anything you don't want public, and never publish API keys or .env files. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:312e81,100:0f172a&height=100&section=footer" width="100%" alt="" />
