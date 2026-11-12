@@ -1,10 +1,10 @@
 <!-- ============ HERO ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6366f1&height=190&section=header&text=Anamika%20Kumari&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=I%20learn%20by%20building%20%C2%B7%20Full-Stack%20%C2%B7%20AI%2FML&descSize=17&descAlignY=58" width="100%" alt="Anamika Kumari" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,40:312e81,75:4f46e5,100:818cf8&height=230&section=header&text=Anamika%20Kumari&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20in%20the%20making%20%C2%B7%20Full-Stack%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=60" width="100%" alt="Anamika Kumari" />
 
 <a href="https://github.com/tanamikaa">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=818CF8&center=true&vCenter=true&width=640&lines=CS+undergrad+at+Sitare+University+%C2%B7+Lucknow;Full-stack+apps+with+Next.js%2C+FastAPI+%26+Supabase;Multilingual+RAG+%C2%B7+Resume+AI+%C2%B7+IR+%26+recommenders;Looking+for+SWE+%2F+Full-Stack+%2F+AI-ML+internships" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A5B4FC&center=true&vCenter=true&width=720&height=50&lines=%3E+I+learn+by+building+%F0%9F%9B%A0%EF%B8%8F;%3E+Full-stack%3A+Next.js+%C2%B7+FastAPI+%C2%B7+Supabase;%3E+Applied+AI%3A+multilingual+RAG+%C2%B7+LLM+apps;%3E+Shipping+PlanMyParking+%F0%9F%85%BF%EF%B8%8F+%40+Sitare+Startup+Program;%3E+Open+to+SWE+%2F+AI-ML+internships+%F0%9F%9A%80" alt="Typing intro" />
 </a>
 
 <p>
@@ -26,6 +26,23 @@ I started programming in Class 12 and have learned mostly by shipping things: ro
 - 🤖 **Exploring:** applied AI: LLM APIs, multilingual retrieval, RAG evaluation, information retrieval
 - 🧠 **Practising:** DSA on LeetCode, plus software engineering habits (branches, PRs, reviews, testing)
 - 🚀 **Startup track:** building *PlanMyParking* in the **Sitare Startup Program**
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🧱 Full-Stack Engineering</h4>
+      Role-based platforms with auth, RLS, dashboards and versioned SQL migrations.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤖 Applied AI &amp; IR</h4>
+      LLM-backed apps, multilingual retrieval, and benchmarked RAG pipelines.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧭 Engineering Practice</h4>
+      Branches, PRs, code reviews, testing and shipping in small, verified steps.
+    </td>
+  </tr>
+</table>
 
 <!-- ============ NOW ============ -->
 ## 🔭 Currently Working On
@@ -135,16 +152,6 @@ An information-retrieval take on job search: parse a CV (PDF/DOCX), represent it
 </p>
 
 **Topics:** arrays & strings · two pointers · sliding window · binary search · sorting · recursion · BSTs · graphs · dynamic programming
-
-<!-- ============ STATS ============ -->
-## 📈 GitHub Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=tanamikaa&theme=tokyonight&hide_border=true&background=0D1117" height="165" alt="Contribution streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanamikaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6" height="165" alt="Top languages" />
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tanamikaa&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" width="100%" alt="Contribution graph" />
-</div>
 
 <!-- ============ EDU / EXPERIENCE ============ -->
 ## 🎓 Education & Experience
