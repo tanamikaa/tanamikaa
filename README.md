@@ -104,17 +104,7 @@
 <h3 align="center">🌱 My Journey</h3>
 
 <p align="center">
-  <img src="./assets/journey.svg" width="90%" alt="Timeline: JNV, Dakshana Scholar, first code, B.Tech CSE at Sitare University, full-stack, applied AI, PlanMyParking startup, software engineer" />
-</p>
-
-<!-- ===================== TROPHIES ===================== -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tanamikaa&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub trophies" />
-</p>
-
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tanamikaa&bg_color=0d1117&color=4ade80&line=22c55e&point=ffffff&area=true&area_color=22c55e&hide_border=true&custom_title=Anamika's%20Contribution%20Graph" width="90%" alt="Contribution graph" />
+  <img src="./assets/journey.svg" width="90%" alt="Timeline: JNV, Dakshana Scholar, B.Tech CSE at Sitare University, full-stack, applied AI, PlanMyParking startup, software engineer" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:22c55e&height=90&section=footer" width="100%" alt="" />
