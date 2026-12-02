@@ -1,29 +1,30 @@
-<!-- ===================== INTRO ===================== -->
-<h2 align="center">👋 Hey Everyone, I'm Anamika</h2>
+<!-- ===================== HERO ===================== -->
+<p align="center">
+  <img src="./assets/hero-banner.svg" width="100%" alt="Anamika Kumari: Full-Stack Developer, Applied AI, Startup Builder" />
+</p>
 
 <div align="center">
   <a href="https://github.com/tanamikaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=640&height=50&lines=%F0%9F%92%BB+Welcome+to+My+GitHub+Universe!;Full-Stack+Developer+%C2%B7+Applied+AI;Building+PlanMyParking+%F0%9F%85%BF%EF%B8%8F" alt="Welcome to My GitHub Universe!" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=640&height=48&lines=Welcome+to+My+GitHub+Universe!;I+learn+by+building+real+products;Currently+shipping+PlanMyParking" alt="Welcome to My GitHub Universe!" />
   </a>
 </div>
 
-<img align="right" width="300" src="./assets/coder-girl.svg" alt="Girl coding on a laptop" />
+<p align="center">
+  <a href="mailto:tanamika1207@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/anamika-kumari-9b8154326"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/tanamika/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <img src="https://komarev.com/ghpvc/?username=tanamikaa&label=Profile%20views&color=22c55e&style=for-the-badge" alt="Profile views" />
+</p>
 
-- 🎓 B.Tech CSE student at **Sitare University (SRMU), Lucknow**
-- 🧱 Building full-stack products with **Next.js, TypeScript & Supabase**
-- 🤖 Exploring applied AI: **RAG, semantic search & LLM apps**
-- 🅿️ Building **PlanMyParking** in the Sitare Startup Program
-- 🧠 Practising DSA in **Java & Python**
-- 🤝 Open to **SWE, Full-Stack & AI/ML internships**
+<!-- ===================== ABOUT ===================== -->
+<h3 align="center">👩‍💻 About Me</h3>
 
-<img src="https://komarev.com/ghpvc/?username=tanamikaa&label=Profile%20views&color=22c55e&style=flat" alt="Profile views" />
-
-<a href="mailto:tanamika1207@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/anamika-kumari-9b8154326"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/tanamika/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://github.com/tanamikaa"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br clear="right" />
+<p align="center">
+  I'm a Computer Science student at <b>Sitare University</b> (Class of 2027) who learns by building.<br />
+  I work across the stack, with <b>Next.js</b> and <b>Supabase</b> on the front and <b>FastAPI</b> and <b>PostgreSQL</b> on the back,<br />
+  and I explore applied AI through <b>retrieval systems</b> and <b>LLM apps</b>.<br />
+  Right now I'm building <b>PlanMyParking</b>, a SaaS for parking operators, in the Sitare Startup Program.
+</p>
 
 <!-- ===================== TECH STACK ===================== -->
 <h3 align="center">🛠️ Tech Stack</h3>
@@ -92,19 +93,18 @@
   <a href="https://github.com/tanamikaa/SEIR_Projects">SEIR Projects</a>
 </p>
 
-<!-- ===================== GITHUB ANALYTICS ===================== -->
-<h3 align="center">📊 GitHub Analytics</h3>
+<!-- ===================== WHOAMI ===================== -->
+<h3 align="center">💻 $ whoami</h3>
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="90%" alt="Profile details" />
+  <img src="./assets/terminal.svg" width="90%" alt="Terminal card: who I am, my stack, what I'm building and my status" />
 </p>
+
+<!-- ===================== JOURNEY ===================== -->
+<h3 align="center">🌱 My Journey</h3>
+
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="44.5%" alt="GitHub stats" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="44.5%" alt="Commits by hour" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="44.5%" alt="Top languages by repo" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="44.5%" alt="Top languages by commit" />
+  <img src="./assets/journey.svg" width="90%" alt="Timeline: JNV, Dakshana Scholar, first code, B.Tech CSE at Sitare University, full-stack, applied AI, PlanMyParking startup, software engineer" />
 </p>
 
 <!-- ===================== TROPHIES ===================== -->

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-22 0 960 230" width="960" height="230" role="img" aria-labelledby="title">
+  <title id="title">My journey: from JNV to software engineer</title>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; }
+    .yr { font-size: 12px; font-weight: 700; fill: #4ADE80; }
+    .num { font-family: Consolas, 'Courier New', monospace; font-size: 12px; font-weight: 700; fill: #E6EDF3; }
+    .t { font-size: 14px; font-weight: 700; fill: #E6EDF3; }
+    .s { font-size: 11.5px; fill: #8B949E; }
+    .pulse { animation: pulse 2s ease-out infinite; transform-origin: 860px 90px; transform-box: view-box; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(1.9); opacity: 0; } }
+  </style>
+
+  <rect x="-21" y="1" width="958" height="228" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+
+  <!-- track -->
+  <line x1="55" y1="90" x2="860" y2="90" stroke="#30363D" stroke-width="4" stroke-linecap="round"/>
+  <line x1="55" y1="90" x2="860" y2="90" stroke="#22C55E" stroke-width="4" stroke-linecap="round" stroke-dasharray="805" stroke-dashoffset="805">
+    <animate attributeName="stroke-dashoffset" from="805" to="0" begin="0.2s" dur="3.2s" fill="freeze"/>
+  </line>
+
+  <!-- 1 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.4s" fill="freeze"/>
+    <circle cx="55" cy="90" r="16" fill="#161B22" stroke="#22C55E" stroke-width="3"/>
+    <text x="55" y="94" class="num">01</text>
+    <text x="55" y="135" class="t">JNV</text>
+    <text x="55" y="155" class="s">Navodaya</text>
+    <text x="55" y="171" class="s">Vidyalaya</text>
+  </g>
+  <!-- 2 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.4s" fill="freeze"/>
+    <circle cx="170" cy="90" r="16" fill="#161B22" stroke="#22C55E" stroke-width="3"/>
+    <text x="170" y="94" class="num">02</text>
+    <text x="170" y="135" class="t">Dakshana</text>
+    <text x="170" y="155" class="s">Scholar</text>
+  </g>
+  <!-- 3 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.4s" fill="freeze"/>
+    <circle cx="285" cy="90" r="16" fill="#161B22" stroke="#22C55E" stroke-width="3"/>
+    <text x="285" y="94" class="num">03</text>
+    <text x="285" y="135" class="t">First Code</text>
+    <text x="285" y="155" class="s">Python in</text>
+    <text x="285" y="171" class="s">Class 12</text>
+  </g>
+  <!-- 4 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.4s" fill="freeze"/>
+    <text x="400" y="58" class="yr">2024</text>
+    <circle cx="400" cy="90" r="16" fill="#161B22" stroke="#22C55E" stroke-width="3"/>
+    <text x="400" y="94" class="num">04</text>
+    <text x="400" y="135" class="t">B.Tech CSE</text>
+    <text x="400" y="155" class="s">Sitare University</text>
+    <text x="400" y="171" class="s">100% scholarship</text>
+  </g>
+  <!-- 5 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.4s" fill="freeze"/>
+    <circle cx="515" cy="90" r="16" fill="#161B22" stroke="#22C55E" stroke-width="3"/>
+    <text x="515" y="94" class="num">05</text>
+    <text x="515" y="135" class="t">Full-Stack</text>
+    <text x="515" y="155" class="s">BuildTrack,</text>
+    <text x="515" y="171" class="s">AI Interviewer</text>
+  </g>
+  <!-- 6 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.2s" dur="0.4s" fill="freeze"/>
+    <circle cx="630" cy="90" r="16" fill="#161B22" stroke="#22C55E" stroke-width="3"/>
+    <text x="630" y="94" class="num">06</text>
+    <text x="630" y="135" class="t">Applied AI</text>
+    <text x="630" y="155" class="s">Multilingual RAG,</text>
+    <text x="630" y="171" class="s">Semantic Search</text>
+  </g>
+  <!-- 7 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.6s" dur="0.4s" fill="freeze"/>
+    <text x="745" y="58" class="yr">Now</text>
+    <circle cx="745" cy="90" r="16" fill="#161B22" stroke="#22C55E" stroke-width="3"/>
+    <text x="745" y="94" class="num">07</text>
+    <text x="745" y="135" class="t">Startup</text>
+    <text x="745" y="155" class="s">PlanMyParking</text>
+    <text x="745" y="171" class="s">Sitare Program</text>
+  </g>
+  <!-- 8 (goal) -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.4s" fill="freeze"/>
+    <circle class="pulse" cx="860" cy="90" r="16" fill="#22C55E"/>
+    <text x="860" y="58" class="yr">2027</text>
+    <circle cx="860" cy="90" r="16" fill="#22C55E"/>
+    <text x="860" y="94" class="num" style="fill:#0D1117">08</text>
+    <text x="860" y="135" class="t" style="fill:#4ADE80">Next</text>
+    <text x="860" y="155" class="s">Software</text>
+    <text x="860" y="171" class="s">Engineer</text>
+  </g>
+
+  <text x="458" y="210" class="s" style="font-style:italic">I learn by building, one shipped project at a time.</text>
+</svg>
